@@ -16,3 +16,6 @@ logs/
 Thumbs.db
 .idea/
 .vscode/
+
+# User
+extract-js-techstack copy.js
